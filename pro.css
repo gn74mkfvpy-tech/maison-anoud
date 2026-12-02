@@ -1,0 +1,143 @@
+body{
+    background-color: #E8DFD2;
+    color: #4A3027;
+    font-family: Arial;
+    margin: 0%;
+}
+header{
+    background-color: #4A3027;
+    color: #F5EFE7;
+    text-align: center;
+    padding: 40px;
+    position: relative;
+}
+header h1{
+    font-size: 35px;
+    letter-spacing: 5px;
+    margin: 15px;
+}
+header p{
+    color: #D6B98C;
+    margin: 10px;
+}
+nav{
+    background-color:#E8DCCB;
+    text-align: center;
+    padding: 20px;
+}
+nav a{
+color: #4A3027;
+text-decoration: none;
+margin: 15px;
+}
+nav a:hover{
+    background-color: #D6B98C;
+    color:#4A3027;
+}
+section{
+    text-align: center;
+    padding: 40px;
+    margin: 0;
+}
+section h2{
+    color: #4A3027;
+    font-size: 30px;
+}
+section p{
+    color: #806454;
+    font-size: 18;
+}
+
+logo{
+    width: 100px;
+    height: 100px;
+    display: block;
+    margin: auto;
+}
+.account{
+    position: absolute;
+    tob:20px;
+    right: 20px;
+}
+.account a{
+    display: inline-block;
+    color: #F5EFE7;
+    text-decoration: none;
+    border: 1px solid #D6B98C;
+    padding: 10px;
+    margin: 5px;
+    text-decoration: none;
+    border-radius:5px ;
+}
+.account a:hover{
+    background-color:#D6B98C;
+    color: #4A3027;
+}
+.products{
+    text-align: center;
+}
+.product{
+    display:block;
+    width: 300px;
+    background-color: #F5EFE7;
+    padding: 15px;
+    margin: 20px auto;
+    border: 1px solid #D6B98C;
+    text-align: center;
+    box-sizing: border-box;
+    
+}
+.product img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+
+}
+.product h3 {
+    color:#4A3027;
+    font-size: 18px;
+}
+.product p {
+    color: #806454;
+    font-size: 15px;
+}
+button{
+    background-color: #4A3027;
+    color: #F5EFE7;
+    padding: 12px 20px;
+    border: none;
+}
+button:hover{
+    background-color: #8A6048;
+}
+input, textarea{
+    padding : 12px;
+    margin:8px;
+    border:1px solid #D6B98C;
+    background-color: #FFFCF8;
+}
+footer{
+    background-color: #4A3027;
+    color: #F5EFE7;
+    text-align: center;
+    padding: 30px;
+}
+footer p{
+    color:#D6B98C;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
