@@ -127,7 +127,15 @@ footer{
 footer p{
     color:#D6B98C;
 }
-
+input[type="submit"]{
+    background-color: #4A3027;
+    color: #F5EFE7;
+    border: 1px solid #D6B98C;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
 
 
 
